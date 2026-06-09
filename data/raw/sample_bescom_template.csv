@@ -1,0 +1,6 @@
+financial_year,category,consumers,units_consumed_lakh_units,revenue_demand_lakh,revenue_collection_lakh
+2022-23,domestic,1000000,4500,32000,30000
+2022-23,commercial,250000,2100,19000,17500
+2022-23,street_light,12000,350,2200,2100
+2022-23,public_water_works,5000,420,2600,2400
+2022-23,others,80000,900,7000,6500
