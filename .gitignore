@@ -5,3 +5,9 @@ __pycache__/
 .streamlit/secrets.toml
 data/processed/*.csv
 reports/*.html
+
+# macOS
+.DS_Store
+
+# local backups
+*_backup_*.py
